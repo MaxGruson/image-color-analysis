@@ -1,0 +1,600 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Image Color Analysis 1.3.4\n"
+"Language: de_DE\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Regenerate image colours"
+msgstr "Bildfarben neu generieren"
+
+msgid "Regenerate selected images, or all supported images if none are selected."
+msgstr "Ausgewählte Bilder neu generieren oder alle unterstützten Bilder, wenn keine ausgewählt sind."
+
+msgid "Batch started. Manage its progress in Image Color Analysis settings."
+msgstr "Stapelverarbeitung gestartet. Der Fortschritt kann in den Einstellungen von Image Color Analysis verwaltet werden."
+
+msgid "Select only existing JPEG, PNG or WebP images to regenerate."
+msgstr "Nur vorhandene JPEG-, PNG- oder WebP-Bilder zum erneuten Generieren auswählen."
+
+msgid "The background worker could not be started. Check the site loopback and resume the batch."
+msgstr "Die Hintergrundverarbeitung konnte nicht gestartet werden. Prüfe die Loopback-Verbindung der Website und setze den Stapel fort."
+
+msgid "The background worker stopped. Check the site loopback and resume the batch."
+msgstr "Die Hintergrundverarbeitung wurde angehalten. Prüfe die Loopback-Verbindung der Website und setze den Stapel fort."
+
+msgid "Slate grey"
+msgstr "Schiefergrau"
+
+msgid "Silver"
+msgstr "Silber"
+
+msgid "Ivory"
+msgstr "Elfenbein"
+
+msgid "Cream"
+msgstr "Creme"
+
+msgid "Scarlet"
+msgstr "Scharlachrot"
+
+msgid "Crimson"
+msgstr "Karmesinrot"
+
+msgid "Rose"
+msgstr "Rosenrot"
+
+msgid "Dusty pink"
+msgstr "Altrosa"
+
+msgid "Mauve"
+msgstr "Mauve"
+
+msgid "Fuchsia"
+msgstr "Fuchsia"
+
+msgid "Salmon"
+msgstr "Lachsrosa"
+
+msgid "Terracotta"
+msgstr "Terrakotta"
+
+msgid "Rust"
+msgstr "Rostbraun"
+
+msgid "Apricot"
+msgstr "Apricot"
+
+msgid "Chocolate"
+msgstr "Schokoladenbraun"
+
+msgid "Coffee"
+msgstr "Kaffeebraun"
+
+msgid "Copper"
+msgstr "Kupfer"
+
+msgid "Bronze"
+msgstr "Bronze"
+
+msgid "Sand"
+msgstr "Sand"
+
+msgid "Amber"
+msgstr "Bernstein"
+
+msgid "Mustard"
+msgstr "Senfgelb"
+
+msgid "Ochre"
+msgstr "Ocker"
+
+msgid "Chartreuse"
+msgstr "Chartreusegrün"
+
+msgid "Khaki"
+msgstr "Khaki"
+
+msgid "Moss"
+msgstr "Moosgrün"
+
+msgid "Sage"
+msgstr "Salbeigrün"
+
+msgid "Forest green"
+msgstr "Waldgrün"
+
+msgid "Emerald"
+msgstr "Smaragdgrün"
+
+msgid "Sea green"
+msgstr "Seegrün"
+
+msgid "Aquamarine"
+msgstr "Aquamarin"
+
+msgid "Sky blue"
+msgstr "Himmelblau"
+
+msgid "Cobalt"
+msgstr "Kobaltblau"
+
+msgid "Royal blue"
+msgstr "Königsblau"
+
+msgid "Periwinkle"
+msgstr "Immergrünblau"
+
+msgid "Lilac"
+msgstr "Flieder"
+
+msgid "Orchid"
+msgstr "Orchidee"
+
+msgid "Plum"
+msgstr "Pflaume"
+
+msgid "Indigo"
+msgstr "Indigo"
+
+msgid "Charcoal"
+msgstr "Anthrazit"
+
+msgid "Dark grey"
+msgstr "Dunkelgrau"
+
+msgid "Dark red"
+msgstr "Dunkelrot"
+
+msgid "Burgundy"
+msgstr "Burgunderrot"
+
+msgid "Light red"
+msgstr "Hellrot"
+
+msgid "Light pink"
+msgstr "Hellrosa"
+
+msgid "Dark orange"
+msgstr "Dunkelorange"
+
+msgid "Peach"
+msgstr "Pfirsich"
+
+msgid "Tan"
+msgstr "Hellbraun"
+
+msgid "Beige"
+msgstr "Beige"
+
+msgid "Olive"
+msgstr "Olivgrün"
+
+msgid "Dark green"
+msgstr "Dunkelgrün"
+
+msgid "Teal"
+msgstr "Blaugrün"
+
+msgid "Cyan"
+msgstr "Cyan"
+
+msgid "Light blue"
+msgstr "Hellblau"
+
+msgid "Navy"
+msgstr "Marineblau"
+
+msgid "Dark blue"
+msgstr "Dunkelblau"
+
+msgid "Dark purple"
+msgstr "Dunkelviolett"
+
+msgid "Violet"
+msgstr "Violett"
+
+msgid "Magenta"
+msgstr "Magenta"
+
+msgid "A batch is currently processing. Try again shortly."
+msgstr "Eine Stapelverarbeitung läuft bereits. Bitte versuchen Sie es gleich erneut."
+
+msgid "A temporary image could not be created."
+msgstr "Ein temporäres Bild konnte nicht erstellt werden."
+
+msgid "Actions"
+msgstr "Aktionen"
+
+msgid "Add colour"
+msgstr "Farbe hinzufügen"
+
+msgid "Analyse existing images"
+msgstr "Vorhandene Bilder analysieren"
+
+msgid "Analysed: %1$d. Awaiting analysis: %2$d."
+msgstr "Analysiert: %1$d. Ausstehende Analyse: %2$d."
+
+msgid "Batch processing"
+msgstr "Stapelverarbeitung"
+
+msgid "Batch size"
+msgstr "Stapelgröße"
+
+msgid "Black"
+msgstr "Schwarz"
+
+msgid "Blue"
+msgstr "Blau"
+
+msgid "Brown"
+msgstr "Braun"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Cancel the current batch before starting another."
+msgstr "Brechen Sie die aktuelle Stapelverarbeitung ab, bevor Sie eine neue starten."
+
+msgid "Choose a colour"
+msgstr "Farbe auswählen"
+
+msgid "Choose an image field storing an attachment ID, or provide an attachment ID."
+msgstr "Wählen Sie ein Bildfeld, das eine Anhangs-ID speichert, oder geben Sie eine Anhangs-ID an."
+
+msgid "Choose from the palette"
+msgstr "Aus der Palette auswählen"
+
+msgid "Clear selection"
+msgstr "Auswahl löschen"
+
+msgid "Colour"
+msgstr "Farbe"
+
+msgid "Colour HEX code"
+msgstr "HEX-Farbcode"
+
+msgid "Colour name"
+msgstr "Farbname"
+
+msgid "Complete"
+msgstr "Abgeschlossen"
+
+msgid "Could not load colour suggestions."
+msgstr "Farbvorschläge konnten nicht geladen werden."
+
+msgid "Delete plugin settings and attachment data on uninstall"
+msgstr "Plugin-Einstellungen und Anhangsdaten bei der Deinstallation löschen"
+
+msgid "Every colour needs a name and a unique six-digit HEX value."
+msgstr "Jede Farbe benötigt einen Namen und einen eindeutigen sechsstelligen HEX-Wert."
+
+msgid "Example"
+msgstr "Beispiel"
+
+msgid "Extract colours before matching."
+msgstr "Extrahieren Sie Farben, bevor Sie sie zuordnen."
+
+msgid "Extracted colours"
+msgstr "Extrahierte Farben"
+
+msgid "Green"
+msgstr "Grün"
+
+msgid "Grey"
+msgstr "Grau"
+
+msgid "HEX colour"
+msgstr "HEX-Farbe"
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "Image Color Analysis"
+msgstr "Bildfarbenanalyse"
+
+msgid "Image Color Analysis requires the Imagick or GD PHP extension to analyse images."
+msgstr "Die Bildfarbenanalyse benötigt die PHP-Erweiterung Imagick oder GD, um Bilder zu analysieren."
+
+msgid "Image analysis requires Imagick or GD."
+msgstr "Die Bildanalyse benötigt Imagick oder GD."
+
+msgid "Image colours updated."
+msgstr "Bildfarben aktualisiert."
+
+msgid "Invalid batch type."
+msgstr "Ungültiger Stapeltyp."
+
+msgid "Invalid operation."
+msgstr "Ungültiger Vorgang."
+
+msgid "Lime"
+msgstr "Limette"
+
+msgid "No batch is active."
+msgstr "Keine Stapelverarbeitung aktiv."
+
+msgid "No colour selected"
+msgstr "Keine Farbe ausgewählt"
+
+msgid "No eligible colours have been extracted."
+msgstr "Es wurden keine geeigneten Farben extrahiert."
+
+msgid "No suggestions are available for this image."
+msgstr "Für dieses Bild sind keine Vorschläge verfügbar."
+
+msgid "Orange"
+msgstr "Orange"
+
+msgid "Palette"
+msgstr "Farbpalette"
+
+msgid "Palette matches"
+msgstr "Übereinstimmungen mit der Farbpalette"
+
+msgid "Palette was not saved. Each colour needs a name and a unique six-digit HEX value."
+msgstr "Die Palette wurde nicht gespeichert. Jede Farbe benötigt einen Namen und einen eindeutigen sechsstelligen HEX-Wert."
+
+msgid "Pause"
+msgstr "Pausieren"
+
+msgid "Paused"
+msgstr "Pausiert"
+
+msgid "Permission denied."
+msgstr "Zugriff verweigert."
+
+msgid "Pink"
+msgstr "Rosa"
+
+msgid "Purple"
+msgstr "Violett"
+
+msgid "Re-extract and match"
+msgstr "Erneut extrahieren und zuordnen"
+
+msgid "Re-match images"
+msgstr "Bilder erneut zuordnen"
+
+msgid "Recognisable name"
+msgstr "Erkennbarer Name"
+
+msgid "Red"
+msgstr "Rot"
+
+msgid "Refresh suggestions"
+msgstr "Vorschläge aktualisieren"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Restore defaults"
+msgstr "Standardwerte wiederherstellen"
+
+msgid "Resume"
+msgstr "Fortsetzen"
+
+msgid "Retry failed"
+msgstr "Fehlgeschlagene erneut versuchen"
+
+msgid "Running"
+msgstr "Läuft"
+
+msgid "Select an image to see suggestions."
+msgstr "Wählen Sie ein Bild aus, um Vorschläge zu sehen."
+
+msgid "Selected colour"
+msgstr "Ausgewählte Farbe"
+
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+msgid "Status: %1$s. Processed: %2$d. Remaining: %3$d. Failed: %4$d."
+msgstr "Status: %1$s. Verarbeitet: %2$d. Verbleibend: %3$d. Fehlgeschlagen: %4$d."
+
+msgid "Suggested colours"
+msgstr "Vorgeschlagene Farben"
+
+msgid "The batch cannot perform that action."
+msgstr "Die Stapelverarbeitung kann diese Aktion nicht ausführen."
+
+msgid "The colour field could not be created."
+msgstr "Das Farbfeld konnte nicht erstellt werden."
+
+msgid "The image could not be opened."
+msgstr "Das Bild konnte nicht geöffnet werden."
+
+msgid "The image could not be resized."
+msgstr "Die Bildgröße konnte nicht geändert werden."
+
+msgid "The image format is unsupported or the file is corrupt."
+msgstr "Das Bildformat wird nicht unterstützt oder die Datei ist beschädigt."
+
+msgid "The image is too large to analyse safely with GD."
+msgstr "Das Bild ist zu groß für eine sichere Analyse mit GD."
+
+msgid "The last extraction failed. Re-extract the image after checking its format and server image support."
+msgstr "Die letzte Extraktion ist fehlgeschlagen. Prüfen Sie das Bildformat und die Bildunterstützung des Servers und extrahieren Sie erneut."
+
+msgid "The original image could not be read."
+msgstr "Das Originalbild konnte nicht gelesen werden."
+
+msgid "The original image is unavailable."
+msgstr "Das Originalbild ist nicht verfügbar."
+
+msgid "The palette cannot be empty."
+msgstr "Die Palette darf nicht leer sein."
+
+msgid "The palette is invalid."
+msgstr "Die Palette ist ungültig."
+
+msgid "The request failed. Please try again."
+msgstr "Die Anfrage ist fehlgeschlagen. Bitte versuchen Sie es erneut."
+
+msgid "The resized image could not be read."
+msgstr "Das verkleinerte Bild konnte nicht gelesen werden."
+
+msgid "There is no batch to control."
+msgstr "Es gibt keine Stapelverarbeitung zur Steuerung."
+
+msgid "This attachment is not a supported image."
+msgstr "Dieser Anhang ist kein unterstütztes Bild."
+
+msgid "This image is already being processed."
+msgstr "Dieses Bild wird bereits verarbeitet."
+
+msgid "Turquoise"
+msgstr "Türkis"
+
+msgid "Unknown colour"
+msgstr "Unbekannte Farbe"
+
+msgid "White"
+msgstr "Weiß"
+
+msgid "Yellow"
+msgstr "Gelb"
+
+msgid "You cannot edit this attachment."
+msgstr "Sie können diesen Anhang nicht bearbeiten."
+
+msgid "You cannot manage this setting."
+msgstr "Sie können diese Einstellung nicht verwalten."
+
+msgid "current"
+msgstr "aktuell"
+
+msgid "missing or outdated"
+msgstr "fehlt oder ist veraltet"
+
+msgid "Analyse images and change image overrides"
+msgstr "Bilder analysieren und Bildeinstellungen überschreiben"
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "Ignore"
+msgstr "Ignorieren"
+
+msgid "Ignore black"
+msgstr "Schwarz ignorieren"
+
+msgid "Ignore white"
+msgstr "Weiß ignorieren"
+
+msgid "Image analysis is outdated. Re-analyse the image first."
+msgstr "Die Bildanalyse ist veraltet. Analysiere das Bild zuerst erneut."
+
+msgid "Include"
+msgstr "Einbeziehen"
+
+msgid "Invalid image colour settings."
+msgstr "Ungültige Bildfarbeinstellungen."
+
+msgid "Manage batches"
+msgstr "Stapelverarbeitung verwalten"
+
+msgid "Manage the palette"
+msgstr "Die Palette verwalten"
+
+msgid "Operation"
+msgstr "Vorgang"
+
+msgid "Permissions"
+msgstr "Berechtigungen"
+
+msgid "Role"
+msgstr "Rolle"
+
+msgid "Start"
+msgstr "Starten"
+
+msgid "Use general setting"
+msgstr "Allgemeine Einstellung verwenden"
+
+msgid "Users who manage WordPress settings always have all plugin permissions. Image access also requires permission to edit the attachment."
+msgstr "Benutzer mit Zugriff auf die WordPress-Einstellungen haben immer alle Plugin-Berechtigungen. Für den Bildzugriff ist zusätzlich die Berechtigung zum Bearbeiten des Anhangs erforderlich."
+
+msgid "View colour analysis and suggestions"
+msgstr "Farbanalyse und Vorschläge ansehen"
+
+msgid "Coral"
+msgstr "Koralle"
+
+msgid "Gold"
+msgstr "Gold"
+
+msgid "Invalid role permissions."
+msgstr "Ungültige Rollenberechtigungen."
+
+msgid "Lavender"
+msgstr "Lavendel"
+
+msgid "Light grey"
+msgstr "Hellgrau"
+
+msgid "Mint"
+msgstr "Mintgrün"
+
+msgid "Raspberry"
+msgstr "Himbeere"
+
+msgid "A batch processes existing JPEG, PNG and WebP attachments in the background. New uploads after the batch starts are not included."
+msgstr "Ein Stapel verarbeitet vorhandene JPEG-, PNG- und WebP-Anhänge im Hintergrund. Nach dem Start hochgeladene Dateien werden nicht einbezogen."
+
+msgid "Analyse existing images extracts colours when needed and updates matches; current extractions are reused. Use this after changing extraction settings."
+msgstr "Bilder analysieren extrahiert bei Bedarf Farben und aktualisiert Zuordnungen; aktuelle Extraktionen werden wiederverwendet. Nutze dies nach Änderungen der Extraktionseinstellungen."
+
+msgid "Analysing images also allows viewing their analysis; suggestions require the separate view permission. Automatic upload analysis and background batches do not depend on these role permissions."
+msgstr "Die Bildanalyse erlaubt auch das Anzeigen der Analyse; Vorschläge erfordern die separate Anzeigeberechtigung. Automatische Upload-Analysen und Stapel im Hintergrund hängen nicht von diesen Rollenberechtigungen ab."
+
+msgid "Changing a HEX code or picker suggests a new name, which you can edit. Save changes to apply them; restoring defaults replaces the saved palette immediately."
+msgstr "Beim Ändern eines HEX-Codes oder der Farbauswahl wird ein neuer Name vorgeschlagen, den du bearbeiten kannst. Speichere Änderungen, um sie anzuwenden; das Wiederherstellen der Standardwerte ersetzt die gespeicherte Palette sofort."
+
+msgid "Each image can override these defaults. Save its choices by re-analysing it; changed settings require a new analysis."
+msgstr "Diese Standardeinstellungen können pro Bild überschrieben werden. Speichere die Auswahl durch eine erneute Bildanalyse; geänderte Einstellungen erfordern eine neue Analyse."
+
+msgid "Extracted colours are matched to this palette. Each colour needs a unique six-digit HEX code and a name."
+msgstr "Extrahierte Farben werden mit dieser Palette abgeglichen. Jede Farbe benötigt einen eindeutigen sechsstelligen HEX-Code und einen Namen."
+
+msgid "Maximum images processed per background request. A smaller size reduces work per request but may take longer overall."
+msgstr "Maximale Bildzahl pro Hintergrundanfrage. Eine kleinere Anzahl verringert die Arbeit pro Anfrage, kann insgesamt aber länger dauern."
+
+msgid "Other greys are included. Transparent pixels are always excluded."
+msgstr "Andere Grautöne werden einbezogen. Transparente Pixel werden immer ausgeschlossen."
+
+msgid "Processing starts immediately in the background. You can close this page, then return to check progress. You can pause, resume or cancel; completed work is kept. Failed images can be retried after the batch finishes."
+msgstr "Die Verarbeitung beginnt sofort im Hintergrund. Du kannst diese Seite schließen und später den Fortschritt prüfen. Du kannst pausieren, fortsetzen oder abbrechen; abgeschlossene Arbeit bleibt erhalten. Fehlgeschlagene Bilder können nach Abschluss erneut versucht werden."
+
+msgid "Re-match images updates palette matches without extracting colours again. Images with missing or outdated analysis fail and must be analysed first."
+msgstr "Bilder erneut zuordnen aktualisiert Palettenzuordnungen ohne erneute Farbextraktion. Bilder ohne aktuelle Analyse schlagen fehl und müssen zuerst analysiert werden."
+
+msgid "Select which plugin actions each WordPress role can use. Changes apply to all users with that role."
+msgstr "Wähle die Plugin-Aktionen für jede WordPress-Rolle. Änderungen gelten für alle Benutzer mit dieser Rolle."
+
+msgid "Uninstalling deletes plugin settings, permissions and analysis data when enabled. Deactivating alone does not delete them."
+msgstr "Wenn aktiviert, werden Plugin-Einstellungen, Berechtigungen und Analysedaten bei der Deinstallation gelöscht. Das Deaktivieren allein löscht sie nicht."
+
+msgid "Ignore black and near-black areas so they do not dominate the results and other colours can stand out. Turn this off to include them."
+msgstr "Ignoriere schwarze und fast schwarze Bereiche, damit sie die Ergebnisse nicht dominieren und andere Farben besser zur Geltung kommen. Deaktiviere diese Option, um sie einzubeziehen."
+
+msgid "Ignore white and near-white areas, such as a white background, so other colours can stand out. Turn this off to include them."
+msgstr "Ignoriere weiße und fast weiße Bereiche, etwa einen weißen Hintergrund, damit andere Farben besser zur Geltung kommen. Deaktiviere diese Option, um sie einzubeziehen."
+
+msgid "More info"
+msgstr "Mehr Informationen"
+
+msgid "%s: More info"
+msgstr "%s: Mehr Informationen"
+
+msgid "Choose a whole number of colours from 1 to 10."
+msgstr "Wähle eine ganze Anzahl von 1 bis 10 Farben."
+
+msgid "Extract and match up to this many colours per image. Fewer may be found if the image or palette has too few distinct colours. Changing this requires re-analysis."
+msgstr "Extrahiere und vergleiche höchstens so viele Farben pro Bild. Es können weniger sein, wenn das Bild oder die Palette zu wenige unterschiedliche Farben enthält. Eine Änderung erfordert eine erneute Analyse."
+
+msgid "Number of colours (1-10)"
+msgstr "Anzahl der Farben (1-10)"
+
+msgid "Manage general settings and colour count"
+msgstr "Allgemeine Einstellungen und Farbanzahl verwalten"

@@ -1,0 +1,600 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Image Color Analysis 1.3.4\n"
+"Language: nl_NL\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Regenerate image colours"
+msgstr "Afbeeldingskleuren opnieuw genereren"
+
+msgid "Regenerate selected images, or all supported images if none are selected."
+msgstr "Genereer geselecteerde afbeeldingen opnieuw, of alle ondersteunde afbeeldingen als er geen zijn geselecteerd."
+
+msgid "Batch started. Manage its progress in Image Color Analysis settings."
+msgstr "Batch gestart. Bekijk en beheer de voortgang in de instellingen van Afbeeldingskleuranalyse."
+
+msgid "Select only existing JPEG, PNG or WebP images to regenerate."
+msgstr "Selecteer alleen bestaande JPEG-, PNG- of WebP-afbeeldingen om opnieuw te genereren."
+
+msgid "The background worker could not be started. Check the site loopback and resume the batch."
+msgstr "De achtergrondverwerking kon niet worden gestart. Controleer de loopbackverbinding van de site en hervat de batch."
+
+msgid "The background worker stopped. Check the site loopback and resume the batch."
+msgstr "De achtergrondverwerking is gestopt. Controleer de loopbackverbinding van de site en hervat de batch."
+
+msgid "Slate grey"
+msgstr "Leigrijs"
+
+msgid "Silver"
+msgstr "Zilver"
+
+msgid "Ivory"
+msgstr "Ivoor"
+
+msgid "Cream"
+msgstr "Crème"
+
+msgid "Scarlet"
+msgstr "Scharlakenrood"
+
+msgid "Crimson"
+msgstr "Karmijnrood"
+
+msgid "Rose"
+msgstr "Rozenrood"
+
+msgid "Dusty pink"
+msgstr "Oudroze"
+
+msgid "Mauve"
+msgstr "Mauve"
+
+msgid "Fuchsia"
+msgstr "Fuchsia"
+
+msgid "Salmon"
+msgstr "Zalmroze"
+
+msgid "Terracotta"
+msgstr "Terracotta"
+
+msgid "Rust"
+msgstr "Roestbruin"
+
+msgid "Apricot"
+msgstr "Abrikoos"
+
+msgid "Chocolate"
+msgstr "Chocoladebruin"
+
+msgid "Coffee"
+msgstr "Koffiebruin"
+
+msgid "Copper"
+msgstr "Koper"
+
+msgid "Bronze"
+msgstr "Brons"
+
+msgid "Sand"
+msgstr "Zandkleur"
+
+msgid "Amber"
+msgstr "Amber"
+
+msgid "Mustard"
+msgstr "Mosterdgeel"
+
+msgid "Ochre"
+msgstr "Oker"
+
+msgid "Chartreuse"
+msgstr "Chartreusegroen"
+
+msgid "Khaki"
+msgstr "Kaki"
+
+msgid "Moss"
+msgstr "Mosgroen"
+
+msgid "Sage"
+msgstr "Saliegroen"
+
+msgid "Forest green"
+msgstr "Bosgroen"
+
+msgid "Emerald"
+msgstr "Smaragdgroen"
+
+msgid "Sea green"
+msgstr "Zeegroen"
+
+msgid "Aquamarine"
+msgstr "Aquamarijn"
+
+msgid "Sky blue"
+msgstr "Hemelsblauw"
+
+msgid "Cobalt"
+msgstr "Kobaltblauw"
+
+msgid "Royal blue"
+msgstr "Koningsblauw"
+
+msgid "Periwinkle"
+msgstr "Maagdenpalmblauw"
+
+msgid "Lilac"
+msgstr "Lila"
+
+msgid "Orchid"
+msgstr "Orchidee"
+
+msgid "Plum"
+msgstr "Pruim"
+
+msgid "Indigo"
+msgstr "Indigo"
+
+msgid "Charcoal"
+msgstr "Antraciet"
+
+msgid "Dark grey"
+msgstr "Donkergrijs"
+
+msgid "Dark red"
+msgstr "Donkerrood"
+
+msgid "Burgundy"
+msgstr "Bordeauxrood"
+
+msgid "Light red"
+msgstr "Lichtrood"
+
+msgid "Light pink"
+msgstr "Lichtroze"
+
+msgid "Dark orange"
+msgstr "Donkeroranje"
+
+msgid "Peach"
+msgstr "Perzik"
+
+msgid "Tan"
+msgstr "Lichtbruin"
+
+msgid "Beige"
+msgstr "Beige"
+
+msgid "Olive"
+msgstr "Olijfgroen"
+
+msgid "Dark green"
+msgstr "Donkergroen"
+
+msgid "Teal"
+msgstr "Blauwgroen"
+
+msgid "Cyan"
+msgstr "Cyaan"
+
+msgid "Light blue"
+msgstr "Lichtblauw"
+
+msgid "Navy"
+msgstr "Marineblauw"
+
+msgid "Dark blue"
+msgstr "Donkerblauw"
+
+msgid "Dark purple"
+msgstr "Donkerpaars"
+
+msgid "Violet"
+msgstr "Violet"
+
+msgid "Magenta"
+msgstr "Magenta"
+
+msgid "A batch is currently processing. Try again shortly."
+msgstr "Er wordt momenteel een batch verwerkt. Probeer het zo opnieuw."
+
+msgid "A temporary image could not be created."
+msgstr "Er kon geen tijdelijke afbeelding worden aangemaakt."
+
+msgid "Actions"
+msgstr "Acties"
+
+msgid "Add colour"
+msgstr "Kleur toevoegen"
+
+msgid "Analyse existing images"
+msgstr "Bestaande afbeeldingen analyseren"
+
+msgid "Analysed: %1$d. Awaiting analysis: %2$d."
+msgstr "Geanalyseerd: %1$d. Wachtend op analyse: %2$d."
+
+msgid "Batch processing"
+msgstr "Batchverwerking"
+
+msgid "Batch size"
+msgstr "Batchgrootte"
+
+msgid "Black"
+msgstr "Zwart"
+
+msgid "Blue"
+msgstr "Blauw"
+
+msgid "Brown"
+msgstr "Bruin"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Cancel the current batch before starting another."
+msgstr "Annuleer de huidige batch voordat je een nieuwe start."
+
+msgid "Choose a colour"
+msgstr "Kies een kleur"
+
+msgid "Choose an image field storing an attachment ID, or provide an attachment ID."
+msgstr "Kies een afbeeldingsveld dat een bijlage-ID opslaat, of geef een bijlage-ID op."
+
+msgid "Choose from the palette"
+msgstr "Kies uit het kleurenpalet"
+
+msgid "Clear selection"
+msgstr "Selectie wissen"
+
+msgid "Colour"
+msgstr "Kleur"
+
+msgid "Colour HEX code"
+msgstr "HEX-kleurcode"
+
+msgid "Colour name"
+msgstr "Kleurnaam"
+
+msgid "Complete"
+msgstr "Voltooid"
+
+msgid "Could not load colour suggestions."
+msgstr "Kleursuggesties konden niet worden geladen."
+
+msgid "Delete plugin settings and attachment data on uninstall"
+msgstr "Plugininstellingen en bijlagegegevens verwijderen bij de-installatie"
+
+msgid "Every colour needs a name and a unique six-digit HEX value."
+msgstr "Elke kleur heeft een naam en een unieke HEX-code van zes tekens nodig."
+
+msgid "Example"
+msgstr "Voorbeeld"
+
+msgid "Extract colours before matching."
+msgstr "Extraheer kleuren voordat je ze vergelijkt."
+
+msgid "Extracted colours"
+msgstr "Geëxtraheerde kleuren"
+
+msgid "Green"
+msgstr "Groen"
+
+msgid "Grey"
+msgstr "Grijs"
+
+msgid "HEX colour"
+msgstr "HEX-kleur"
+
+msgid "Image"
+msgstr "Afbeelding"
+
+msgid "Image Color Analysis"
+msgstr "Afbeeldingskleuranalyse"
+
+msgid "Image Color Analysis requires the Imagick or GD PHP extension to analyse images."
+msgstr "Afbeeldingskleuranalyse heeft de PHP-extensie Imagick of GD nodig om afbeeldingen te analyseren."
+
+msgid "Image analysis requires Imagick or GD."
+msgstr "Afbeeldingsanalyse vereist Imagick of GD."
+
+msgid "Image colours updated."
+msgstr "Afbeeldingskleuren bijgewerkt."
+
+msgid "Invalid batch type."
+msgstr "Ongeldig batchtype."
+
+msgid "Invalid operation."
+msgstr "Ongeldige bewerking."
+
+msgid "Lime"
+msgstr "Limoen"
+
+msgid "No batch is active."
+msgstr "Er is geen batch actief."
+
+msgid "No colour selected"
+msgstr "Geen kleur geselecteerd"
+
+msgid "No eligible colours have been extracted."
+msgstr "Er zijn geen geschikte kleuren geëxtraheerd."
+
+msgid "No suggestions are available for this image."
+msgstr "Er zijn geen suggesties beschikbaar voor deze afbeelding."
+
+msgid "Orange"
+msgstr "Oranje"
+
+msgid "Palette"
+msgstr "Kleurenpalet"
+
+msgid "Palette matches"
+msgstr "Overeenkomsten met het kleurenpalet"
+
+msgid "Palette was not saved. Each colour needs a name and a unique six-digit HEX value."
+msgstr "Het kleurenpalet is niet opgeslagen. Elke kleur heeft een naam en een unieke HEX-code van zes tekens nodig."
+
+msgid "Pause"
+msgstr "Pauzeren"
+
+msgid "Paused"
+msgstr "Gepauzeerd"
+
+msgid "Permission denied."
+msgstr "Toegang geweigerd."
+
+msgid "Pink"
+msgstr "Roze"
+
+msgid "Purple"
+msgstr "Paars"
+
+msgid "Re-extract and match"
+msgstr "Opnieuw extraheren en vergelijken"
+
+msgid "Re-match images"
+msgstr "Afbeeldingen opnieuw vergelijken"
+
+msgid "Recognisable name"
+msgstr "Herkenbare naam"
+
+msgid "Red"
+msgstr "Rood"
+
+msgid "Refresh suggestions"
+msgstr "Suggesties vernieuwen"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Restore defaults"
+msgstr "Standaardwaarden herstellen"
+
+msgid "Resume"
+msgstr "Hervatten"
+
+msgid "Retry failed"
+msgstr "Mislukte opnieuw proberen"
+
+msgid "Running"
+msgstr "Bezig"
+
+msgid "Select an image to see suggestions."
+msgstr "Selecteer een afbeelding om suggesties te zien."
+
+msgid "Selected colour"
+msgstr "Geselecteerde kleur"
+
+msgid "Settings saved."
+msgstr "Instellingen opgeslagen."
+
+msgid "Status: %1$s. Processed: %2$d. Remaining: %3$d. Failed: %4$d."
+msgstr "Status: %1$s. Verwerkt: %2$d. Resterend: %3$d. Mislukt: %4$d."
+
+msgid "Suggested colours"
+msgstr "Voorgestelde kleuren"
+
+msgid "The batch cannot perform that action."
+msgstr "De batch kan deze actie niet uitvoeren."
+
+msgid "The colour field could not be created."
+msgstr "Het kleurveld kon niet worden aangemaakt."
+
+msgid "The image could not be opened."
+msgstr "De afbeelding kon niet worden geopend."
+
+msgid "The image could not be resized."
+msgstr "Het formaat van de afbeelding kon niet worden aangepast."
+
+msgid "The image format is unsupported or the file is corrupt."
+msgstr "Het afbeeldingsformaat wordt niet ondersteund of het bestand is beschadigd."
+
+msgid "The image is too large to analyse safely with GD."
+msgstr "De afbeelding is te groot om veilig met GD te analyseren."
+
+msgid "The last extraction failed. Re-extract the image after checking its format and server image support."
+msgstr "De laatste extractie is mislukt. Controleer het afbeeldingsformaat en de ondersteuning op de server en extraheer opnieuw."
+
+msgid "The original image could not be read."
+msgstr "De oorspronkelijke afbeelding kon niet worden gelezen."
+
+msgid "The original image is unavailable."
+msgstr "De oorspronkelijke afbeelding is niet beschikbaar."
+
+msgid "The palette cannot be empty."
+msgstr "Het kleurenpalet mag niet leeg zijn."
+
+msgid "The palette is invalid."
+msgstr "Het kleurenpalet is ongeldig."
+
+msgid "The request failed. Please try again."
+msgstr "Het verzoek is mislukt. Probeer het opnieuw."
+
+msgid "The resized image could not be read."
+msgstr "De verkleinde afbeelding kon niet worden gelezen."
+
+msgid "There is no batch to control."
+msgstr "Er is geen batch om te beheren."
+
+msgid "This attachment is not a supported image."
+msgstr "Deze bijlage is geen ondersteunde afbeelding."
+
+msgid "This image is already being processed."
+msgstr "Deze afbeelding wordt al verwerkt."
+
+msgid "Turquoise"
+msgstr "Turkoois"
+
+msgid "Unknown colour"
+msgstr "Onbekende kleur"
+
+msgid "White"
+msgstr "Wit"
+
+msgid "Yellow"
+msgstr "Geel"
+
+msgid "You cannot edit this attachment."
+msgstr "Je kunt deze bijlage niet bewerken."
+
+msgid "You cannot manage this setting."
+msgstr "Je kunt deze instelling niet beheren."
+
+msgid "current"
+msgstr "actueel"
+
+msgid "missing or outdated"
+msgstr "ontbreekt of is verouderd"
+
+msgid "Analyse images and change image overrides"
+msgstr "Afbeeldingen analyseren en afbeeldingsinstellingen aanpassen"
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "Ignore"
+msgstr "Negeren"
+
+msgid "Ignore black"
+msgstr "Zwart negeren"
+
+msgid "Ignore white"
+msgstr "Wit negeren"
+
+msgid "Image analysis is outdated. Re-analyse the image first."
+msgstr "De afbeeldingsanalyse is verouderd. Analyseer de afbeelding eerst opnieuw."
+
+msgid "Include"
+msgstr "Meenemen"
+
+msgid "Invalid image colour settings."
+msgstr "Ongeldige kleurinstellingen voor de afbeelding."
+
+msgid "Manage batches"
+msgstr "Batchverwerking beheren"
+
+msgid "Manage the palette"
+msgstr "Het kleurenpalet beheren"
+
+msgid "Operation"
+msgstr "Bewerking"
+
+msgid "Permissions"
+msgstr "Rechten"
+
+msgid "Role"
+msgstr "Rol"
+
+msgid "Start"
+msgstr "Starten"
+
+msgid "Use general setting"
+msgstr "Algemene instelling gebruiken"
+
+msgid "Users who manage WordPress settings always have all plugin permissions. Image access also requires permission to edit the attachment."
+msgstr "Gebruikers die WordPress-instellingen beheren hebben altijd alle pluginrechten. Voor toegang tot afbeeldingen is ook toestemming nodig om de bijlage te bewerken."
+
+msgid "View colour analysis and suggestions"
+msgstr "Kleuranalyse en suggesties bekijken"
+
+msgid "Coral"
+msgstr "Koraal"
+
+msgid "Gold"
+msgstr "Goud"
+
+msgid "Invalid role permissions."
+msgstr "Ongeldige rolrechten."
+
+msgid "Lavender"
+msgstr "Lavendel"
+
+msgid "Light grey"
+msgstr "Lichtgrijs"
+
+msgid "Mint"
+msgstr "Mint"
+
+msgid "Raspberry"
+msgstr "Framboos"
+
+msgid "A batch processes existing JPEG, PNG and WebP attachments in the background. New uploads after the batch starts are not included."
+msgstr "Een batch verwerkt bestaande JPEG-, PNG- en WebP-bijlagen op de achtergrond. Uploads na de start van de batch worden niet meegenomen."
+
+msgid "Analyse existing images extracts colours when needed and updates matches; current extractions are reused. Use this after changing extraction settings."
+msgstr "Bestaande afbeeldingen analyseren extraheert kleuren waar nodig en werkt overeenkomsten bij; actuele extracties worden hergebruikt. Gebruik dit na het wijzigen van extractie-instellingen."
+
+msgid "Analysing images also allows viewing their analysis; suggestions require the separate view permission. Automatic upload analysis and background batches do not depend on these role permissions."
+msgstr "Afbeeldingen analyseren geeft ook toegang tot hun analyse; voor suggesties is het afzonderlijke bekijkrecht nodig. Automatische analyse bij uploaden en batches op de achtergrond zijn niet afhankelijk van deze rolrechten."
+
+msgid "Changing a HEX code or picker suggests a new name, which you can edit. Save changes to apply them; restoring defaults replaces the saved palette immediately."
+msgstr "Bij het wijzigen van een HEX-code of kleurkiezer wordt een nieuwe naam voorgesteld, die je kunt aanpassen. Sla wijzigingen op om ze toe te passen; standaardwaarden herstellen vervangt het opgeslagen palet direct."
+
+msgid "Each image can override these defaults. Save its choices by re-analysing it; changed settings require a new analysis."
+msgstr "Per afbeelding kun je van deze standaardinstellingen afwijken. Sla de keuzes op door de afbeelding opnieuw te analyseren; gewijzigde instellingen vereisen een nieuwe analyse."
+
+msgid "Extracted colours are matched to this palette. Each colour needs a unique six-digit HEX code and a name."
+msgstr "Geëxtraheerde kleuren worden vergeleken met dit palet. Elke kleur heeft een unieke HEX-code van zes tekens en een naam nodig."
+
+msgid "Maximum images processed per background request. A smaller size reduces work per request but may take longer overall."
+msgstr "Maximumaantal afbeeldingen per achtergrondverzoek. Een kleiner aantal beperkt het werk per verzoek, maar kan in totaal langer duren."
+
+msgid "Other greys are included. Transparent pixels are always excluded."
+msgstr "Andere grijstinten worden meegenomen. Transparante pixels worden altijd uitgesloten."
+
+msgid "Processing starts immediately in the background. You can close this page, then return to check progress. You can pause, resume or cancel; completed work is kept. Failed images can be retried after the batch finishes."
+msgstr "De verwerking start direct op de achtergrond. Je kunt deze pagina sluiten en later terugkomen om de voortgang te bekijken. Je kunt pauzeren, hervatten of annuleren; voltooid werk blijft behouden. Mislukte afbeeldingen kun je opnieuw proberen nadat de batch is voltooid."
+
+msgid "Re-match images updates palette matches without extracting colours again. Images with missing or outdated analysis fail and must be analysed first."
+msgstr "Afbeeldingen opnieuw vergelijken werkt paletovereenkomsten bij zonder opnieuw kleuren te extraheren. Afbeeldingen met ontbrekende of verouderde analyses mislukken en moeten eerst worden geanalyseerd."
+
+msgid "Select which plugin actions each WordPress role can use. Changes apply to all users with that role."
+msgstr "Kies welke pluginfuncties elke WordPress-rol mag gebruiken. Wijzigingen gelden voor alle gebruikers met die rol."
+
+msgid "Uninstalling deletes plugin settings, permissions and analysis data when enabled. Deactivating alone does not delete them."
+msgstr "Als dit is ingeschakeld, worden plugininstellingen, rechten en analysegegevens verwijderd bij het de-installeren. Alleen deactiveren verwijdert deze gegevens niet."
+
+msgid "Ignore black and near-black areas so they do not dominate the results and other colours can stand out. Turn this off to include them."
+msgstr "Negeer zwarte en bijna zwarte delen, zodat ze de resultaten niet overheersen en andere kleuren beter naar voren komen. Schakel dit uit om ze mee te nemen."
+
+msgid "Ignore white and near-white areas, such as a white background, so other colours can stand out. Turn this off to include them."
+msgstr "Negeer witte en bijna witte delen, zoals een witte achtergrond, zodat andere kleuren beter naar voren komen. Schakel dit uit om ze mee te nemen."
+
+msgid "More info"
+msgstr "Meer informatie"
+
+msgid "%s: More info"
+msgstr "%s: Meer informatie"
+
+msgid "Choose a whole number of colours from 1 to 10."
+msgstr "Kies een geheel aantal kleuren van 1 tot en met 10."
+
+msgid "Extract and match up to this many colours per image. Fewer may be found if the image or palette has too few distinct colours. Changing this requires re-analysis."
+msgstr "Extraheer en vergelijk maximaal dit aantal kleuren per afbeelding. Het kunnen er minder zijn als de afbeelding of het palet te weinig verschillende kleuren heeft. Een wijziging vereist een nieuwe analyse."
+
+msgid "Number of colours (1-10)"
+msgstr "Aantal kleuren (1-10)"
+
+msgid "Manage general settings and colour count"
+msgstr "Algemene instellingen en aantal kleuren beheren"

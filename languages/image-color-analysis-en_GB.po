@@ -1,0 +1,600 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Image Color Analysis 1.3.4\n"
+"Language: en_GB\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Regenerate image colours"
+msgstr "Regenerate image colours"
+
+msgid "Regenerate selected images, or all supported images if none are selected."
+msgstr "Regenerate selected images, or all supported images if none are selected."
+
+msgid "Batch started. Manage its progress in Image Color Analysis settings."
+msgstr "Batch started. Manage its progress in Image Color Analysis settings."
+
+msgid "Select only existing JPEG, PNG or WebP images to regenerate."
+msgstr "Select only existing JPEG, PNG or WebP images to regenerate."
+
+msgid "The background worker could not be started. Check the site loopback and resume the batch."
+msgstr "The background worker could not be started. Check the site loopback and resume the batch."
+
+msgid "The background worker stopped. Check the site loopback and resume the batch."
+msgstr "The background worker stopped. Check the site loopback and resume the batch."
+
+msgid "Slate grey"
+msgstr "Slate grey"
+
+msgid "Silver"
+msgstr "Silver"
+
+msgid "Ivory"
+msgstr "Ivory"
+
+msgid "Cream"
+msgstr "Cream"
+
+msgid "Scarlet"
+msgstr "Scarlet"
+
+msgid "Crimson"
+msgstr "Crimson"
+
+msgid "Rose"
+msgstr "Rose"
+
+msgid "Dusty pink"
+msgstr "Dusty pink"
+
+msgid "Mauve"
+msgstr "Mauve"
+
+msgid "Fuchsia"
+msgstr "Fuchsia"
+
+msgid "Salmon"
+msgstr "Salmon"
+
+msgid "Terracotta"
+msgstr "Terracotta"
+
+msgid "Rust"
+msgstr "Rust"
+
+msgid "Apricot"
+msgstr "Apricot"
+
+msgid "Chocolate"
+msgstr "Chocolate"
+
+msgid "Coffee"
+msgstr "Coffee"
+
+msgid "Copper"
+msgstr "Copper"
+
+msgid "Bronze"
+msgstr "Bronze"
+
+msgid "Sand"
+msgstr "Sand"
+
+msgid "Amber"
+msgstr "Amber"
+
+msgid "Mustard"
+msgstr "Mustard"
+
+msgid "Ochre"
+msgstr "Ochre"
+
+msgid "Chartreuse"
+msgstr "Chartreuse"
+
+msgid "Khaki"
+msgstr "Khaki"
+
+msgid "Moss"
+msgstr "Moss"
+
+msgid "Sage"
+msgstr "Sage"
+
+msgid "Forest green"
+msgstr "Forest green"
+
+msgid "Emerald"
+msgstr "Emerald"
+
+msgid "Sea green"
+msgstr "Sea green"
+
+msgid "Aquamarine"
+msgstr "Aquamarine"
+
+msgid "Sky blue"
+msgstr "Sky blue"
+
+msgid "Cobalt"
+msgstr "Cobalt"
+
+msgid "Royal blue"
+msgstr "Royal blue"
+
+msgid "Periwinkle"
+msgstr "Periwinkle"
+
+msgid "Lilac"
+msgstr "Lilac"
+
+msgid "Orchid"
+msgstr "Orchid"
+
+msgid "Plum"
+msgstr "Plum"
+
+msgid "Indigo"
+msgstr "Indigo"
+
+msgid "Charcoal"
+msgstr "Charcoal"
+
+msgid "Dark grey"
+msgstr "Dark grey"
+
+msgid "Dark red"
+msgstr "Dark red"
+
+msgid "Burgundy"
+msgstr "Burgundy"
+
+msgid "Light red"
+msgstr "Light red"
+
+msgid "Light pink"
+msgstr "Light pink"
+
+msgid "Dark orange"
+msgstr "Dark orange"
+
+msgid "Peach"
+msgstr "Peach"
+
+msgid "Tan"
+msgstr "Tan"
+
+msgid "Beige"
+msgstr "Beige"
+
+msgid "Olive"
+msgstr "Olive"
+
+msgid "Dark green"
+msgstr "Dark green"
+
+msgid "Teal"
+msgstr "Teal"
+
+msgid "Cyan"
+msgstr "Cyan"
+
+msgid "Light blue"
+msgstr "Light blue"
+
+msgid "Navy"
+msgstr "Navy"
+
+msgid "Dark blue"
+msgstr "Dark blue"
+
+msgid "Dark purple"
+msgstr "Dark purple"
+
+msgid "Violet"
+msgstr "Violet"
+
+msgid "Magenta"
+msgstr "Magenta"
+
+msgid "A batch is currently processing. Try again shortly."
+msgstr "A batch is currently processing. Try again shortly."
+
+msgid "A batch processes existing JPEG, PNG and WebP attachments in the background. New uploads after the batch starts are not included."
+msgstr "A batch processes existing JPEG, PNG and WebP attachments in the background. New uploads after the batch starts are not included."
+
+msgid "A temporary image could not be created."
+msgstr "A temporary image could not be created."
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Add colour"
+msgstr "Add colour"
+
+msgid "Analyse existing images"
+msgstr "Analyse existing images"
+
+msgid "Analyse existing images extracts colours when needed and updates matches; current extractions are reused. Use this after changing extraction settings."
+msgstr "Analyse existing images extracts colours when needed and updates matches; current extractions are reused. Use this after changing extraction settings."
+
+msgid "Analyse images and change image overrides"
+msgstr "Analyse images and change image overrides"
+
+msgid "Analysed: %1$d. Awaiting analysis: %2$d."
+msgstr "Analysed: %1$d. Awaiting analysis: %2$d."
+
+msgid "Analysing images also allows viewing their analysis; suggestions require the separate view permission. Automatic upload analysis and background batches do not depend on these role permissions."
+msgstr "Analysing images also allows viewing their analysis; suggestions require the separate view permission. Automatic upload analysis and background batches do not depend on these role permissions."
+
+msgid "Batch processing"
+msgstr "Batch processing"
+
+msgid "Batch size"
+msgstr "Batch size"
+
+msgid "Black"
+msgstr "Black"
+
+msgid "Blue"
+msgstr "Blue"
+
+msgid "Brown"
+msgstr "Brown"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Cancel the current batch before starting another."
+msgstr "Cancel the current batch before starting another."
+
+msgid "Changing a HEX code or picker suggests a new name, which you can edit. Save changes to apply them; restoring defaults replaces the saved palette immediately."
+msgstr "Changing a HEX code or picker suggests a new name, which you can edit. Save changes to apply them; restoring defaults replaces the saved palette immediately."
+
+msgid "Choose a colour"
+msgstr "Choose a colour"
+
+msgid "Choose an image field storing an attachment ID, or provide an attachment ID."
+msgstr "Choose an image field storing an attachment ID, or provide an attachment ID."
+
+msgid "Choose from the palette"
+msgstr "Choose from the palette"
+
+msgid "Clear selection"
+msgstr "Clear selection"
+
+msgid "Colour"
+msgstr "Colour"
+
+msgid "Colour HEX code"
+msgstr "Colour HEX code"
+
+msgid "Colour name"
+msgstr "Colour name"
+
+msgid "Complete"
+msgstr "Complete"
+
+msgid "Coral"
+msgstr "Coral"
+
+msgid "Could not load colour suggestions."
+msgstr "Could not load colour suggestions."
+
+msgid "Delete plugin settings and attachment data on uninstall"
+msgstr "Delete plugin settings and attachment data on uninstall"
+
+msgid "Each image can override these defaults. Save its choices by re-analysing it; changed settings require a new analysis."
+msgstr "Each image can override these defaults. Save its choices by re-analysing it; changed settings require a new analysis."
+
+msgid "Every colour needs a name and a unique six-digit HEX value."
+msgstr "Every colour needs a name and a unique six-digit HEX value."
+
+msgid "Example"
+msgstr "Example"
+
+msgid "Extract colours before matching."
+msgstr "Extract colours before matching."
+
+msgid "Extracted colours"
+msgstr "Extracted colours"
+
+msgid "Extracted colours are matched to this palette. Each colour needs a unique six-digit HEX code and a name."
+msgstr "Extracted colours are matched to this palette. Each colour needs a unique six-digit HEX code and a name."
+
+msgid "General"
+msgstr "General"
+
+msgid "Gold"
+msgstr "Gold"
+
+msgid "Green"
+msgstr "Green"
+
+msgid "Grey"
+msgstr "Grey"
+
+msgid "HEX colour"
+msgstr "HEX colour"
+
+msgid "Ignore"
+msgstr "Ignore"
+
+msgid "Ignore black"
+msgstr "Ignore black"
+
+msgid "Ignore white"
+msgstr "Ignore white"
+
+msgid "Image"
+msgstr "Image"
+
+msgid "Image Color Analysis"
+msgstr "Image Colour Analysis"
+
+msgid "Image Color Analysis requires the Imagick or GD PHP extension to analyse images."
+msgstr "Image Colour Analysis requires the Imagick or GD PHP extension to analyse images."
+
+msgid "Image analysis is outdated. Re-analyse the image first."
+msgstr "Image analysis is outdated. Re-analyse the image first."
+
+msgid "Image analysis requires Imagick or GD."
+msgstr "Image analysis requires Imagick or GD."
+
+msgid "Image colours updated."
+msgstr "Image colours updated."
+
+msgid "Include"
+msgstr "Include"
+
+msgid "Invalid batch type."
+msgstr "Invalid batch type."
+
+msgid "Invalid image colour settings."
+msgstr "Invalid image colour settings."
+
+msgid "Invalid operation."
+msgstr "Invalid operation."
+
+msgid "Invalid role permissions."
+msgstr "Invalid role permissions."
+
+msgid "Lavender"
+msgstr "Lavender"
+
+msgid "Light grey"
+msgstr "Light grey"
+
+msgid "Lime"
+msgstr "Lime"
+
+msgid "Manage batches"
+msgstr "Manage batches"
+
+msgid "Manage the palette"
+msgstr "Manage the palette"
+
+msgid "Maximum images processed per background request. A smaller size reduces work per request but may take longer overall."
+msgstr "Maximum images processed per background request. A smaller size reduces work per request but may take longer overall."
+
+msgid "Mint"
+msgstr "Mint"
+
+msgid "No batch is active."
+msgstr "No batch is active."
+
+msgid "No colour selected"
+msgstr "No colour selected"
+
+msgid "No eligible colours have been extracted."
+msgstr "No eligible colours have been extracted."
+
+msgid "No suggestions are available for this image."
+msgstr "No suggestions are available for this image."
+
+msgid "Operation"
+msgstr "Operation"
+
+msgid "Orange"
+msgstr "Orange"
+
+msgid "Other greys are included. Transparent pixels are always excluded."
+msgstr "Other greys are included. Transparent pixels are always excluded."
+
+msgid "Palette"
+msgstr "Palette"
+
+msgid "Palette matches"
+msgstr "Palette matches"
+
+msgid "Palette was not saved. Each colour needs a name and a unique six-digit HEX value."
+msgstr "Palette was not saved. Each colour needs a name and a unique six-digit HEX value."
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Paused"
+msgstr "Paused"
+
+msgid "Permission denied."
+msgstr "Permission denied."
+
+msgid "Permissions"
+msgstr "Permissions"
+
+msgid "Pink"
+msgstr "Pink"
+
+msgid "Processing starts immediately in the background. You can close this page, then return to check progress. You can pause, resume or cancel; completed work is kept. Failed images can be retried after the batch finishes."
+msgstr "Processing starts immediately in the background. You can close this page, then return to check progress. You can pause, resume or cancel; completed work is kept. Failed images can be retried after the batch finishes."
+
+msgid "Purple"
+msgstr "Purple"
+
+msgid "Raspberry"
+msgstr "Raspberry"
+
+msgid "Re-extract and match"
+msgstr "Re-extract and match"
+
+msgid "Re-match images"
+msgstr "Re-match images"
+
+msgid "Re-match images updates palette matches without extracting colours again. Images with missing or outdated analysis fail and must be analysed first."
+msgstr "Re-match images updates palette matches without extracting colours again. Images with missing or outdated analysis fail and must be analysed first."
+
+msgid "Recognisable name"
+msgstr "Recognisable name"
+
+msgid "Red"
+msgstr "Red"
+
+msgid "Refresh suggestions"
+msgstr "Refresh suggestions"
+
+msgid "Remove"
+msgstr "Remove"
+
+msgid "Restore defaults"
+msgstr "Restore defaults"
+
+msgid "Resume"
+msgstr "Resume"
+
+msgid "Retry failed"
+msgstr "Retry failed"
+
+msgid "Role"
+msgstr "Role"
+
+msgid "Running"
+msgstr "Running"
+
+msgid "Select an image to see suggestions."
+msgstr "Select an image to see suggestions."
+
+msgid "Select which plugin actions each WordPress role can use. Changes apply to all users with that role."
+msgstr "Select which plugin actions each WordPress role can use. Changes apply to all users with that role."
+
+msgid "Selected colour"
+msgstr "Selected colour"
+
+msgid "Settings saved."
+msgstr "Settings saved."
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Status: %1$s. Processed: %2$d. Remaining: %3$d. Failed: %4$d."
+msgstr "Status: %1$s. Processed: %2$d. Remaining: %3$d. Failed: %4$d."
+
+msgid "Suggested colours"
+msgstr "Suggested colours"
+
+msgid "The batch cannot perform that action."
+msgstr "The batch cannot perform that action."
+
+msgid "The colour field could not be created."
+msgstr "The colour field could not be created."
+
+msgid "The image could not be opened."
+msgstr "The image could not be opened."
+
+msgid "The image could not be resized."
+msgstr "The image could not be resized."
+
+msgid "The image format is unsupported or the file is corrupt."
+msgstr "The image format is unsupported or the file is corrupt."
+
+msgid "The image is too large to analyse safely with GD."
+msgstr "The image is too large to analyse safely with GD."
+
+msgid "The last extraction failed. Re-extract the image after checking its format and server image support."
+msgstr "The last extraction failed. Re-extract the image after checking its format and server image support."
+
+msgid "The original image could not be read."
+msgstr "The original image could not be read."
+
+msgid "The original image is unavailable."
+msgstr "The original image is unavailable."
+
+msgid "The palette cannot be empty."
+msgstr "The palette cannot be empty."
+
+msgid "The palette is invalid."
+msgstr "The palette is invalid."
+
+msgid "The request failed. Please try again."
+msgstr "The request failed. Please try again."
+
+msgid "The resized image could not be read."
+msgstr "The resized image could not be read."
+
+msgid "There is no batch to control."
+msgstr "There is no batch to control."
+
+msgid "This attachment is not a supported image."
+msgstr "This attachment is not a supported image."
+
+msgid "This image is already being processed."
+msgstr "This image is already being processed."
+
+msgid "Turquoise"
+msgstr "Turquoise"
+
+msgid "Uninstalling deletes plugin settings, permissions and analysis data when enabled. Deactivating alone does not delete them."
+msgstr "Uninstalling deletes plugin settings, permissions and analysis data when enabled. Deactivating alone does not delete them."
+
+msgid "Unknown colour"
+msgstr "Unknown colour"
+
+msgid "Use general setting"
+msgstr "Use general setting"
+
+msgid "Users who manage WordPress settings always have all plugin permissions. Image access also requires permission to edit the attachment."
+msgstr "Users who manage WordPress settings always have all plugin permissions. Image access also requires permission to edit the attachment."
+
+msgid "View colour analysis and suggestions"
+msgstr "View colour analysis and suggestions"
+
+msgid "White"
+msgstr "White"
+
+msgid "Yellow"
+msgstr "Yellow"
+
+msgid "You cannot edit this attachment."
+msgstr "You cannot edit this attachment."
+
+msgid "You cannot manage this setting."
+msgstr "You cannot manage this setting."
+
+msgid "current"
+msgstr "current"
+
+msgid "missing or outdated"
+msgstr "missing or outdated"
+
+msgid "Ignore black and near-black areas so they do not dominate the results and other colours can stand out. Turn this off to include them."
+msgstr "Ignore black and near-black areas so they do not dominate the results and other colours can stand out. Turn this off to include them."
+
+msgid "Ignore white and near-white areas, such as a white background, so other colours can stand out. Turn this off to include them."
+msgstr "Ignore white and near-white areas, such as a white background, so other colours can stand out. Turn this off to include them."
+
+msgid "More info"
+msgstr "More info"
+
+msgid "%s: More info"
+msgstr "%s: More info"
+
+msgid "Choose a whole number of colours from 1 to 10."
+msgstr "Choose a whole number of colours from 1 to 10."
+
+msgid "Extract and match up to this many colours per image. Fewer may be found if the image or palette has too few distinct colours. Changing this requires re-analysis."
+msgstr "Extract and match up to this many colours per image. Fewer may be found if the image or palette has too few distinct colours. Changing this requires re-analysis."
+
+msgid "Number of colours (1-10)"
+msgstr "Number of colours (1-10)"
+
+msgid "Manage general settings and colour count"
+msgstr "Manage general settings and colour count"

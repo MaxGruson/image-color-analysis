@@ -1,0 +1,142 @@
+.ica-swatch {
+	border: 1px solid #777;
+	display: inline-block;
+	height: 1em;
+	vertical-align: middle;
+	width: 1em;
+}
+
+.ica-setting {
+	margin: 1.25rem 0;
+	max-width: 62rem;
+}
+
+.ica-setting label {
+	font-weight: 600;
+}
+
+.ica-setting .description {
+	line-height: 1.5;
+	margin: 0.35rem 0 0 1.6rem;
+}
+
+.ica-short-help {
+	display: inline;
+}
+
+.ica-help-button {
+	border: 1px solid currentColor;
+	border-radius: 50%;
+	cursor: pointer;
+	display: inline-block;
+	font-weight: 600;
+	line-height: 1.5;
+	margin-left: 0.4rem;
+	text-align: center;
+	width: 1.25rem;
+}
+
+.ica-long-help {
+	margin: 1rem 0;
+}
+
+.ica-settings-help {
+	background-color: var(--ica-help-background, #fff);
+	border-left: 4px solid #2271b1;
+	margin: 0.75rem 0 1.25rem;
+	max-width: 62rem;
+	padding: 0.75rem 1rem;
+}
+
+.ica-settings-help p,
+.ica-settings-help ul {
+	line-height: 1.5;
+	margin: 0 0 0.75rem;
+}
+
+.ica-settings-help ul {
+	list-style: disc;
+	padding-left: 1.5rem;
+}
+
+.ica-settings-help li {
+	margin-bottom: 0.5rem;
+}
+
+.ica-settings-help > :last-child {
+	margin-bottom: 0;
+}
+
+.ica-palette-table {
+	max-width: 47.5rem;
+}
+
+.ica-palette-table td {
+	vertical-align: middle;
+}
+
+.ica-palette-table .ica-hex {
+	width: 9em;
+}
+
+.ica-palette-table .ica-picker {
+	height: 2.5em;
+	padding: 2px;
+	vertical-align: middle;
+	width: 3em;
+}
+
+.ica-attachment .button {
+	margin: 2px 0;
+}
+
+.ica-attachment table.ica-results {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.ica-attachment table.ica-results tr {
+	display: table-row;
+}
+
+.ica-attachment .ica-results th,
+.ica-attachment .ica-results td {
+	padding: 2px 0.5rem 2px 0;
+	text-align: left;
+	vertical-align: top;
+	width: 50%;
+}
+
+.ica-attachment .ica-match-status {
+	font-weight: 400;
+}
+
+.ica-batch-size {
+	width: 5em;
+}
+
+.ica-batch[hidden] {
+	display: none;
+}
+
+.ica-permissions {
+	max-width: 75rem;
+}
+
+.ica-permissions th,
+.ica-permissions td {
+	vertical-align: middle;
+}
+
+.ica-carbon .ica-color-choice {
+	margin: 0 4px 4px 0;
+}
+
+.ica-carbon .ica-color-choice[aria-pressed="true"] {
+	border-color: var(--ica-focus-color, #2271b1);
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.ica-carbon-original {
+	display: none;
+}
