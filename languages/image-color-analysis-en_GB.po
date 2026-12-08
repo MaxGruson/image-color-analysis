@@ -254,11 +254,8 @@ msgstr "Changing a HEX code or picker suggests a new name, which you can edit. S
 msgid "Choose a colour"
 msgstr "Choose a colour"
 
-msgid "Choose an image field storing an attachment ID, or provide an attachment ID."
-msgstr "Choose an image field storing an attachment ID, or provide an attachment ID."
-
-msgid "Choose from the palette"
-msgstr "Choose from the palette"
+msgid "Colour palette"
+msgstr "Colour palette"
 
 msgid "Clear selection"
 msgstr "Clear selection"
@@ -494,9 +491,6 @@ msgstr "Suggested colours"
 msgid "The batch cannot perform that action."
 msgstr "The batch cannot perform that action."
 
-msgid "The colour field could not be created."
-msgstr "The colour field could not be created."
-
 msgid "The image could not be opened."
 msgstr "The image could not be opened."
 
@@ -544,9 +538,6 @@ msgstr "Turquoise"
 
 msgid "Uninstalling deletes plugin settings, permissions and analysis data when enabled. Deactivating alone does not delete them."
 msgstr "Uninstalling deletes plugin settings, permissions and analysis data when enabled. Deactivating alone does not delete them."
-
-msgid "Unknown colour"
-msgstr "Unknown colour"
 
 msgid "Use general setting"
 msgstr "Use general setting"
@@ -598,3 +589,22 @@ msgstr "Number of colours (1-10)"
 
 msgid "Manage general settings and colour count"
 msgstr "Manage general settings and colour count"
+
+msgid "The linked image field must store an attachment ID."
+msgstr "The linked image field must store an attachment ID."
+
+msgid "No image is linked to this field."
+msgstr "No image is linked to this field."
+
+msgid "Loading colour suggestions…"
+msgstr "Loading colour suggestions…"
+
+msgid "Custom colour"
+msgstr "Custom colour"
+
+
+msgid "HEX value"
+msgstr "HEX value"
+
+msgid "Pick one of the colours matched to the image."
+msgstr "Pick one of the colours matched to the image."

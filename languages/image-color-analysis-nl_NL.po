@@ -239,11 +239,8 @@ msgstr "Annuleer de huidige batch voordat je een nieuwe start."
 msgid "Choose a colour"
 msgstr "Kies een kleur"
 
-msgid "Choose an image field storing an attachment ID, or provide an attachment ID."
-msgstr "Kies een afbeeldingsveld dat een bijlage-ID opslaat, of geef een bijlage-ID op."
-
-msgid "Choose from the palette"
-msgstr "Kies uit het kleurenpalet"
+msgid "Colour palette"
+msgstr "Kleurenpalet"
 
 msgid "Clear selection"
 msgstr "Selectie wissen"
@@ -398,9 +395,6 @@ msgstr "Voorgestelde kleuren"
 msgid "The batch cannot perform that action."
 msgstr "De batch kan deze actie niet uitvoeren."
 
-msgid "The colour field could not be created."
-msgstr "Het kleurveld kon niet worden aangemaakt."
-
 msgid "The image could not be opened."
 msgstr "De afbeelding kon niet worden geopend."
 
@@ -445,9 +439,6 @@ msgstr "Deze afbeelding wordt al verwerkt."
 
 msgid "Turquoise"
 msgstr "Turkoois"
-
-msgid "Unknown colour"
-msgstr "Onbekende kleur"
 
 msgid "White"
 msgstr "Wit"
@@ -598,3 +589,22 @@ msgstr "Aantal kleuren (1-10)"
 
 msgid "Manage general settings and colour count"
 msgstr "Algemene instellingen en aantal kleuren beheren"
+
+msgid "The linked image field must store an attachment ID."
+msgstr "Het gekoppelde afbeeldingsveld moet een bijlage-ID opslaan."
+
+msgid "No image is linked to this field."
+msgstr "Er is geen afbeelding aan dit veld gekoppeld."
+
+msgid "Loading colour suggestions…"
+msgstr "Kleursuggesties laden…"
+
+msgid "Custom colour"
+msgstr "Aangepaste kleur"
+
+
+msgid "HEX value"
+msgstr "HEX-waarde"
+
+msgid "Pick one of the colours matched to the image."
+msgstr "Kies een van de kleuren die bij de afbeelding passen."

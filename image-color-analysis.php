@@ -3,7 +3,7 @@
  * Plugin Name: Image Color Analysis
  * Description: Extracts prominent image colours and matches them to a configurable palette.
  * Author: Max Gruson & Copilot
- * Version: 1.3.4
+ * Version: 1.4.0
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Text Domain: image-color-analysis
@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) || exit;
 
 define( 'ICA_FILE', __FILE__ );
 define( 'ICA_DIR', plugin_dir_path( __FILE__ ) );
-define( 'ICA_VERSION', '1.3.4' );
+define( 'ICA_VERSION', '1.4.0' );
 
 require_once ICA_DIR . 'includes/class-ica-palette.php';
 require_once ICA_DIR . 'includes/class-ica-extractor.php';
@@ -93,8 +93,8 @@ add_action(
   'carbon_fields_register_fields',
   static function () {
     if ( class_exists( 'Carbon_Fields\\Field\\Field' ) && class_exists( 'Carbon_Fields\\Field' ) ) {
-      require_once ICA_DIR . 'includes/integrations/class-ica-carbon-fields.php';
-      ICA_Carbon_Fields::init();
+      require_once ICA_DIR . 'includes/integrations/class-ica-color-field.php';
+      ICA_Color_Field::register();
     }
   },
   1

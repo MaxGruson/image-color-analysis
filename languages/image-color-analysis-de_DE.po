@@ -239,11 +239,8 @@ msgstr "Brechen Sie die aktuelle Stapelverarbeitung ab, bevor Sie eine neue star
 msgid "Choose a colour"
 msgstr "Farbe auswählen"
 
-msgid "Choose an image field storing an attachment ID, or provide an attachment ID."
-msgstr "Wählen Sie ein Bildfeld, das eine Anhangs-ID speichert, oder geben Sie eine Anhangs-ID an."
-
-msgid "Choose from the palette"
-msgstr "Aus der Palette auswählen"
+msgid "Colour palette"
+msgstr "Farbpalette"
 
 msgid "Clear selection"
 msgstr "Auswahl löschen"
@@ -398,9 +395,6 @@ msgstr "Vorgeschlagene Farben"
 msgid "The batch cannot perform that action."
 msgstr "Die Stapelverarbeitung kann diese Aktion nicht ausführen."
 
-msgid "The colour field could not be created."
-msgstr "Das Farbfeld konnte nicht erstellt werden."
-
 msgid "The image could not be opened."
 msgstr "Das Bild konnte nicht geöffnet werden."
 
@@ -445,9 +439,6 @@ msgstr "Dieses Bild wird bereits verarbeitet."
 
 msgid "Turquoise"
 msgstr "Türkis"
-
-msgid "Unknown colour"
-msgstr "Unbekannte Farbe"
 
 msgid "White"
 msgstr "Weiß"
@@ -598,3 +589,22 @@ msgstr "Anzahl der Farben (1-10)"
 
 msgid "Manage general settings and colour count"
 msgstr "Allgemeine Einstellungen und Farbanzahl verwalten"
+
+msgid "The linked image field must store an attachment ID."
+msgstr "Das verknüpfte Bildfeld muss eine Anhang-ID speichern."
+
+msgid "No image is linked to this field."
+msgstr "Diesem Feld ist kein Bild zugeordnet."
+
+msgid "Loading colour suggestions…"
+msgstr "Farbvorschläge werden geladen …"
+
+msgid "Custom colour"
+msgstr "Eigene Farbe"
+
+
+msgid "HEX value"
+msgstr "HEX-Wert"
+
+msgid "Pick one of the colours matched to the image."
+msgstr "Wählen Sie eine der zum Bild passenden Farben."

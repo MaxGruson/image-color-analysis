@@ -239,11 +239,8 @@ msgstr "Cancela el lote actual antes de iniciar otro."
 msgid "Choose a colour"
 msgstr "Elegir un color"
 
-msgid "Choose an image field storing an attachment ID, or provide an attachment ID."
-msgstr "Elige un campo de imagen que guarde un ID de adjunto o proporciona un ID de adjunto."
-
-msgid "Choose from the palette"
-msgstr "Elegir de la paleta"
+msgid "Colour palette"
+msgstr "Paleta de colores"
 
 msgid "Clear selection"
 msgstr "Borrar selección"
@@ -398,9 +395,6 @@ msgstr "Colores sugeridos"
 msgid "The batch cannot perform that action."
 msgstr "El lote no puede realizar esta acción."
 
-msgid "The colour field could not be created."
-msgstr "No se ha podido crear el campo de color."
-
 msgid "The image could not be opened."
 msgstr "No se ha podido abrir la imagen."
 
@@ -445,9 +439,6 @@ msgstr "Esta imagen ya se está procesando."
 
 msgid "Turquoise"
 msgstr "Turquesa"
-
-msgid "Unknown colour"
-msgstr "Color desconocido"
 
 msgid "White"
 msgstr "Blanco"
@@ -598,3 +589,22 @@ msgstr "Número de colores (1-10)"
 
 msgid "Manage general settings and colour count"
 msgstr "Gestionar los ajustes generales y el número de colores"
+
+msgid "The linked image field must store an attachment ID."
+msgstr "El campo de imagen vinculado debe guardar un ID de adjunto."
+
+msgid "No image is linked to this field."
+msgstr "No hay ninguna imagen vinculada a este campo."
+
+msgid "Loading colour suggestions…"
+msgstr "Cargando sugerencias de color…"
+
+msgid "Custom colour"
+msgstr "Color personalizado"
+
+
+msgid "HEX value"
+msgstr "Valor HEX"
+
+msgid "Pick one of the colours matched to the image."
+msgstr "Elige uno de los colores que coinciden con la imagen."

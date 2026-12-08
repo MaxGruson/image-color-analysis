@@ -51,20 +51,39 @@ the same structure with unique six-digit HEX colours. The
 `ica_extraction_failed`, `ica_matching_failed` and
 `ica_attachment_colors_updated` actions receive an attachment ID and data or
 `WP_Error`. The `ica_palette_changed` action receives the new and previous
-saved palettes. The plugin does not store a user's selected colour; integrations
-can save a chosen HEX value in their own fields.
+saved palettes. The core plugin does not store a selected colour; integrations
+can save a chosen HEX value in their own fields, as the Carbon Fields field does.
 
 ## Carbon Fields
 
-Carbon Fields is optional and is not included with the plugin. When available,
-call `ICA_Carbon_Fields::color_field( $name, $label, $source )` on
-`carbon_fields_register_fields` at priority 10 or later. The source must be an
-existing image field storing an attachment ID or a fixed attachment ID. Check
-the returned field for `WP_Error` before adding it to a container.
+Carbon Fields is optional and is not included with the plugin. When it is
+available, the plugin registers an `ica_color` field type. Create it on
+`carbon_fields_register_fields` at priority 10 or later:
 
+```php
+Field::make( 'ica_color', 'hero_color', __( 'Colour' ) )
+    ->set_image_field( 'hero_image' )
+    ->set_custom_colors( true )
+    ->set_help_text( __( 'Pick a colour that matches the image.' ) );
+```
+
+- `set_image_field( $field )` links an image field, by name or as the field
+  object, that stores an attachment ID. Passing an image field that stores a URL
+  raises a Carbon Fields syntax error.
+- `set_attachment_id( $id )` links a fixed attachment instead.
+- `set_custom_colors( true )` adds a custom-colour option with a colour picker
+  and HEX input. It is off by default.
+- Standard Carbon Fields methods such as `set_help_text()`, `set_width()`,
+  `set_required()`, `set_default_value()` and `set_conditional_logic()` work as
+  usual.
+
+The field type is registered on `carbon_fields_register_fields` at priority 1.
 Put linked image and colour fields in the same container or complex-field
-group. Suggestions do not change the saved value until a colour is selected.
-See the [integration example](examples/carbon-fields-integration.php).
+group. The value is stored as an uppercase HEX string such as `#FF9103`, or an
+empty string, and is read with the usual `carbon_get_*()` functions. Suggestions
+are loaded over AJAX and require permission to edit the attachment. The editor
+interface is described in the [WordPress readme](readme.txt). See the
+[integration example](examples/carbon-fields-integration.php).
 
 ## Analysis and matching
 
@@ -98,6 +117,9 @@ node tests/test-batch-selection.js
 
 These are isolated CLI tests and do not replace testing against a running
 WordPress installation.
+
+PHP files follow the WordPress coding standards with two-space indentation.
+Run `phpcs` from the repository root; it picks up the included `phpcs.xml`.
 
 ## Authors and license
 

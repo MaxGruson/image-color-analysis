@@ -1,7 +1,7 @@
 === Image Color Analysis ===
 Requires at least: 6.2
 Requires PHP: 7.4
-Stable tag: 1.3.4
+Stable tag: 1.4.0
 License: GPL-2.0-or-later
 
 Extract prominent image colours and match them to a configurable palette.
@@ -67,6 +67,24 @@ Managing permissions is restricted to WordPress administrators with settings
 access. Viewing or analysing an individual attachment also requires permission
 to edit it. Administrators have all plugin permissions.
 
+== Choosing a colour with Carbon Fields ==
+
+When a theme or plugin adds an Image Color Analysis colour field with Carbon
+Fields, editors choose a colour next to the linked image field. The field shows
+the selected colour, with a Clear selection link, followed by up to three
+options. Only one option is open at a time:
+
+* Suggested colours: palette colours matched to the selected image, shown as
+  swatches with their names.
+* Colour palette: every colour in the active palette.
+* Custom colour: a colour picker and HEX input, if the developer enabled it.
+
+When the edit screen opens, the option containing the saved colour is shown.
+Switching options does not change the saved colour; picking a colour or
+clearing the selection does. After changing the palette, use Refresh
+suggestions to re-match the selected image. Suggestions are only shown to users
+who can edit the selected image.
+
 == Frequently Asked Questions ==
 
 = Will uninstalling delete my data? =
@@ -82,3 +100,14 @@ for the developer API and Carbon Fields example.
 == Authors ==
 
 Max Gruson & Copilot
+
+== Changelog ==
+
+= 1.4.0 =
+
+* New Carbon Fields colour field with suggested colours, the colour palette and an
+  optional custom colour.
+
+= 1.3.4 =
+
+* Initial public release.

@@ -1,37 +1,69 @@
-/* global wp, icaCarbon */
+/* global icaCarbon */
 (() => {
 	'use strict';
 
-	const { createElement: h, Fragment, useEffect, useRef, useState } = wp.element;
+	const cf = window.cf;
+	const { createElement: h, useEffect, useRef, useState } = cf.vendor['@wordpress/element'];
+	const HEX = /^#[0-9A-F]{6}$/i;
+	const upper = (value) => String(value || '').toUpperCase();
 
-	const withSuggestions = (Original) => (props) => {
-		const classes = props.field.classes || [];
-		if (!classes.includes('ica-color-field')) {
-			return h(Original, props);
+	/**
+	 * Derive the linked image input name from this field's input name, e.g.
+	 * "cf[_complex][0][_color]" + "image" becomes "cf[_complex][0][_image]".
+	 */
+	function siblingName(name, baseName, imageField) {
+		const match = /\[([^[\]]*)\]$/.exec(name);
+		const last = match ? match[1] : name;
+		const prefix = last.endsWith(baseName) ? last.slice(0, last.length - baseName.length) : '';
+		return match ? `${name.slice(0, match.index)}[${prefix}${imageField}]` : prefix + imageField;
+	}
+
+	// The nearest matching input wins, so complex groups and blocks resolve to their own image.
+	function findInput(start, name) {
+		const selector = `input[name="${CSS.escape(name)}"]`;
+		for (let node = start; node; node = node.parentElement) {
+			const input = node.querySelector(selector);
+			if (input) return input;
 		}
-		return h(LinkedColor, { Original, fieldProps: props });
-	};
+		return null;
+	}
 
-	function LinkedColor({ Original, fieldProps }) {
-		const marker = fieldProps.field.classes.find((name) => name.startsWith('ica-source-'));
-		const fixed = fieldProps.field.classes.find((name) => name.startsWith('ica-attachment-'));
+	function Swatches({ entries, value, onSelect, label }) {
+		return h('div', { className: 'ica-color__swatches', role: 'group', 'aria-label': label },
+			entries.map((entry) => h('button', {
+				key: entry.hex,
+				type: 'button',
+				className: 'ica-color__swatch',
+				title: entry.hex,
+				'aria-pressed': entry.hex === value,
+				onClick: () => onSelect(entry.hex),
+			},
+			h('span', { className: 'ica-color__chip', style: { backgroundColor: entry.hex }, 'aria-hidden': true }),
+			h('span', { className: 'ica-color__name' }, entry.name)))
+		);
+	}
+
+	function IcaColorField({ id, name, value, field, onChange }) {
 		const root = useRef(null);
-		const [attachmentId, setAttachmentId] = useState(fixed ? Number(fixed.slice('ica-attachment-'.length)) : 0);
+		const current = HEX.test(value) ? upper(value) : '';
+		const [attachmentId, setAttachmentId] = useState(field.imageField ? 0 : Number(field.attachmentId) || 0);
 		const [matches, setMatches] = useState([]);
 		const [palette, setPalette] = useState(icaCarbon.palette);
-		const [refresh, setRefresh] = useState(0);
 		const [message, setMessage] = useState('');
+		const [refresh, setRefresh] = useState(0);
+		const [loaded, setLoaded] = useState(false);
+		const [source, setSource] = useState('');
+		const [hexText, setHexText] = useState(current);
 
-		// Track the image field within the same container or complex-field group.
+		useEffect(() => setHexText(current), [current]);
+
+		// Follow the linked image field, which may mount or change after this field.
 		useEffect(() => {
-			if (!marker || !root.current) return undefined;
-			const scope = root.current.closest('.cf-complex__group') || root.current.closest('.cf-container') || root.current.closest('.postbox');
-			if (!scope) {
-				setMessage(icaCarbon.error);
-				return undefined;
-			}
+			if (!field.imageField || !root.current) return undefined;
+			const target = siblingName(name, field.base_name, field.imageField);
+			const scope = root.current.closest('.postbox, form') || root.current.ownerDocument.body;
 			const update = () => {
-				const input = scope.querySelector(`.cf-image.${marker} input[type="hidden"]`);
+				const input = root.current && findInput(root.current, target);
 				setAttachmentId(input ? Number(input.value) || 0 : 0);
 			};
 			const observer = new MutationObserver(update);
@@ -39,68 +71,108 @@
 			scope.addEventListener('change', update);
 			update();
 			return () => { observer.disconnect(); scope.removeEventListener('change', update); };
-		}, [marker]);
+		}, [name, field.base_name, field.imageField]);
 
-		// Ignore responses from a previous image after the selection changes.
+		// Ignore responses for a previous image after the selection changes.
 		useEffect(() => {
 			let cancelled = false;
 			setMatches([]);
+			setLoaded(false);
 			if (!attachmentId) {
-				setMessage(icaCarbon.selectImage);
+				setMessage(field.imageField ? icaCarbon.selectImage : icaCarbon.noSource);
+				setLoaded(true);
 				return () => { cancelled = true; };
 			}
-			setMessage('');
+			setMessage(icaCarbon.loading);
 			const body = new URLSearchParams({ action: 'ica_suggestions', nonce: icaCarbon.nonce, id: attachmentId });
-			fetch(icaCarbon.ajax, {
-				method: 'POST',
-				credentials: 'same-origin',
-				headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' },
-				body,
-			})
+			fetch(icaCarbon.ajax, { method: 'POST', credentials: 'same-origin', body })
 				.then(async (response) => {
 					const data = await response.json();
-					if (!response.ok || !data.success) throw new Error(data.data?.message || icaCarbon.error);
+					if (!response.ok || !data.success) throw new Error((data.data && data.data.message) || icaCarbon.error);
 					return data.data;
 				})
 				.then((data) => {
-					if (!cancelled) {
-						setMatches(data.matches);
-						setPalette(data.palette);
-						setMessage(data.matches.length ? '' : icaCarbon.empty);
-					}
+					if (cancelled) return;
+					setMatches(data.matches.map((match) => ({ hex: upper(match.color), name: match.name })));
+					setPalette(data.palette);
+					setMessage(data.matches.length ? '' : icaCarbon.empty);
+					setLoaded(true);
 				})
-				.catch((error) => { if (!cancelled) setMessage(error.message); });
+				.catch((error) => {
+					if (cancelled) return;
+					setMessage(error.message || icaCarbon.error);
+					setLoaded(true);
+				});
 			return () => { cancelled = true; };
-		}, [attachmentId, refresh]);
+		}, [attachmentId, refresh, field.imageField]);
 
-		const choose = (hex) => fieldProps.onChange(fieldProps.id, hex);
-		const selected = palette.find((entry) => entry.hex.toUpperCase() === String(fieldProps.value).toUpperCase());
-		const button = (entry, key) => h('button', {
-			key,
-			type: 'button',
-			className: 'button ica-color-choice',
-			onClick: () => choose(entry.hex),
-			'aria-pressed': fieldProps.value === entry.hex,
-		}, h('span', { className: 'ica-swatch', style: { backgroundColor: entry.hex }, 'aria-hidden': true }), ` ${entry.label}`);
+		const setCustomHex = (hex) => {
+			setHexText(hex);
+			if (HEX.test(hex)) onChange(id, upper(hex));
+		};
 
-		return h(Fragment, null,
-			h('div', { className: 'ica-carbon-original' }, h(Original, fieldProps)),
-			h('div', { className: 'ica-carbon', ref: root },
-				h('p', null, h('strong', null, icaCarbon.selected), ': ',
-					fieldProps.value ? h(Fragment, null, h('span', { className: 'ica-swatch', style: { backgroundColor: fieldProps.value }, 'aria-hidden': true }), ` ${selected ? selected.name : icaCarbon.unknown}`) : icaCarbon.none
-				),
-				h('button', { type: 'button', className: 'button', disabled: !fieldProps.value, onClick: () => choose('') }, icaCarbon.clear),
-				h('p', null, h('strong', null, icaCarbon.suggestions)),
-				h('button', { type: 'button', className: 'button', disabled: !attachmentId, onClick: () => setRefresh(refresh + 1) }, icaCarbon.refresh),
-				h('p', { 'aria-live': 'polite' }, message),
-				h('div', null, matches.map((match, index) => button({ hex: match.color, label: match.name }, index))),
-				h('p', null, h('strong', null, icaCarbon.paletteLabel)),
-				icaCarbon.paletteError ? h('p', { role: 'alert' }, icaCarbon.paletteError) : null,
-				h('div', null, palette.map((entry) => button({ hex: entry.hex, label: entry.name }, entry.hex)))
+		const paletteEntries = palette.map((entry) => ({ hex: upper(entry.hex), name: entry.name }));
+		const known = matches.find((entry) => entry.hex === current) || paletteEntries.find((entry) => entry.hex === current);
+
+		// Until the editor picks a source, open the one that holds the saved colour.
+		let autoSource = 'suggested';
+		if (current && !known && field.customColors) autoSource = 'custom';
+		else if (current && known && loaded && !matches.some((entry) => entry.hex === current)) autoSource = 'palette';
+		const active = source || autoSource;
+
+		const panels = {
+			suggested: () => h('div', { className: 'ica-color__panel' },
+				message ? h('p', { className: 'ica-color__message', 'aria-live': 'polite' }, message) : null,
+				matches.length ? h(Swatches, { entries: matches, value: current, onSelect: (hex) => onChange(id, hex), label: icaCarbon.suggestions }) : null,
+				attachmentId ? h('button', { type: 'button', className: 'button-link ica-color__refresh', onClick: () => setRefresh(refresh + 1) }, icaCarbon.refresh) : null
+			),
+			palette: () => h('div', { className: 'ica-color__panel ica-color__panel--palette' },
+				icaCarbon.paletteError ? h('p', { className: 'ica-color__message', role: 'alert' }, icaCarbon.paletteError) : null,
+				h(Swatches, { entries: paletteEntries, value: current, onSelect: (hex) => onChange(id, hex), label: icaCarbon.paletteLabel })
+			),
+			custom: () => h('div', { className: 'ica-color__panel ica-color__custom-inputs' },
+				h('input', {
+					type: 'color',
+					value: (current || '#000000').toLowerCase(),
+					'aria-label': icaCarbon.custom,
+					onChange: (event) => setCustomHex(event.target.value),
+				}),
+				h('input', {
+					type: 'text',
+					className: 'ica-color__hex',
+					value: hexText,
+					maxLength: 7,
+					placeholder: '#000000',
+					'aria-label': icaCarbon.customHex,
+					onChange: (event) => setCustomHex(event.target.value.trim()),
+				})
+			),
+		};
+		const sources = [
+			{ key: 'suggested', label: icaCarbon.suggestions },
+			{ key: 'palette', label: icaCarbon.paletteLabel },
+		];
+		if (field.customColors) sources.push({ key: 'custom', label: icaCarbon.custom });
+
+		return h('div', { className: 'ica-color', ref: root },
+			h('input', { type: 'hidden', id, name, value: current }),
+			h('div', { className: 'ica-color__current' },
+				h('span', { className: `ica-color__chip ica-color__chip--small${current ? '' : ' is-empty'}`, style: current ? { backgroundColor: current } : null, 'aria-hidden': true }),
+				h('span', null, `${icaCarbon.selected}: `, current ? h('strong', null, known ? known.name : icaCarbon.custom, ` (${current})`) : icaCarbon.none),
+				current ? h('button', { type: 'button', className: 'button-link ica-color__clear', onClick: () => onChange(id, '') }, icaCarbon.clear) : null
+			),
+			h('div', { className: 'ica-color__sources' },
+				sources.map((entry) => h('div', { key: entry.key, className: `ica-color__source${entry.key === active ? ' is-active' : ''}` },
+					h('label', { className: 'ica-color__source-label' },
+						// Unnamed so the choice of source is never submitted with the post.
+						h('input', { type: 'radio', checked: entry.key === active, onChange: () => setSource(entry.key) }),
+						` ${entry.label}`
+					),
+					entry.key === active ? panels[entry.key]() : null
+				))
 			)
 		);
 	}
 
-	wp.hooks.addFilter('carbon-fields.color.metabox', 'image-color-analysis/linked-color', withSuggestions);
-	wp.hooks.addFilter('carbon-fields.color.block', 'image-color-analysis/linked-color', withSuggestions);
+	cf.core.registerFieldType('ica_color', IcaColorField);
 })();

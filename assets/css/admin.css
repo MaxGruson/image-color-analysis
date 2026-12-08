@@ -128,15 +128,119 @@
 	vertical-align: middle;
 }
 
-.ica-carbon .ica-color-choice {
-	margin: 0 4px 4px 0;
+.ica-color__current,
+.ica-color__custom-inputs {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
 }
 
-.ica-carbon .ica-color-choice[aria-pressed="true"] {
-	border-color: var(--ica-focus-color, #2271b1);
-	box-shadow: 0 0 0 1px #2271b1;
+.ica-color__sources {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	margin-top: 0.75rem;
 }
 
-.ica-carbon-original {
-	display: none;
+.ica-color__source + .ica-color__source {
+	border-top: 1px solid #dcdcde;
+}
+
+.ica-color__source.is-active {
+	background: #f6f7f7;
+}
+
+.ica-color__source-label {
+	align-items: center;
+	cursor: pointer;
+	display: flex;
+	gap: 0.25rem;
+	padding: 0.5rem 0.75rem;
+}
+
+.ica-color__source.is-active .ica-color__source-label {
+	font-weight: 600;
+}
+
+.ica-color__panel {
+	padding: 0 0.75rem 0.75rem;
+}
+
+.ica-color__message {
+	margin: 0 0 0.5rem;
+}
+
+.ica-color__swatches {
+	display: grid;
+	gap: 0.5rem;
+	grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr));
+	margin: 0 0 0.5rem;
+}
+
+.ica-color__swatch {
+	align-items: center;
+	background: none;
+	border: 2px solid transparent;
+	border-radius: 4px;
+	cursor: pointer;
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	padding: 0.25rem;
+	text-align: center;
+}
+
+.ica-color__swatch:hover .ica-color__chip {
+	transform: scale(1.05);
+}
+
+.ica-color__swatch:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+	outline-offset: 1px;
+}
+
+.ica-color__swatch[aria-pressed="true"] {
+	border-color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.ica-color__chip {
+	aspect-ratio: 1;
+	border: 1px solid rgba(0, 0, 0, 0.2);
+	border-radius: 2px;
+	display: block;
+	transition: transform 0.1s ease-in-out;
+	width: 3rem;
+}
+
+.ica-color__chip--small {
+	width: 1.5rem;
+}
+
+.ica-color__chip--small.is-empty {
+	background-image: linear-gradient(45deg, #ddd 25%, transparent 25%, transparent 75%, #ddd 75%);
+	background-size: 8px 8px;
+}
+
+.ica-color__name {
+	font-size: 12px;
+	line-height: 1.3;
+	word-break: break-word;
+}
+
+.ica-color__panel--palette .ica-color__swatches {
+	grid-template-columns: repeat(auto-fill, minmax(4rem, 1fr));
+}
+
+.ica-color__panel--palette .ica-color__chip {
+	width: 2rem;
+}
+
+.ica-color__custom-inputs input[type="color"] {
+	height: 2.25rem;
+	padding: 2px;
+	width: 3rem;
+}
+
+.ica-color__hex {
+	width: 7em;
 }

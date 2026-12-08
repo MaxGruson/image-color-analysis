@@ -239,11 +239,8 @@ msgstr "Annulez le traitement en cours avant d’en démarrer un autre."
 msgid "Choose a colour"
 msgstr "Choisir une couleur"
 
-msgid "Choose an image field storing an attachment ID, or provide an attachment ID."
-msgstr "Choisissez un champ image qui stocke un identifiant de pièce jointe, ou indiquez cet identifiant."
-
-msgid "Choose from the palette"
-msgstr "Choisir dans la palette"
+msgid "Colour palette"
+msgstr "Palette de couleurs"
 
 msgid "Clear selection"
 msgstr "Effacer la sélection"
@@ -393,13 +390,10 @@ msgid "Status: %1$s. Processed: %2$d. Remaining: %3$d. Failed: %4$d."
 msgstr "État : %1$s. Traitées : %2$d. Restantes : %3$d. Échecs : %4$d."
 
 msgid "Suggested colours"
-msgstr "Couleurs suggérées"
+msgstr "Couleurs sugg?r?es"
 
 msgid "The batch cannot perform that action."
 msgstr "Le traitement ne peut pas effectuer cette action."
-
-msgid "The colour field could not be created."
-msgstr "Impossible de créer le champ de couleur."
 
 msgid "The image could not be opened."
 msgstr "Impossible d’ouvrir l’image."
@@ -445,9 +439,6 @@ msgstr "Cette image est déjà en cours de traitement."
 
 msgid "Turquoise"
 msgstr "Turquoise"
-
-msgid "Unknown colour"
-msgstr "Couleur inconnue"
 
 msgid "White"
 msgstr "Blanc"
@@ -598,3 +589,22 @@ msgstr "Nombre de couleurs (1-10)"
 
 msgid "Manage general settings and colour count"
 msgstr "Gérer les réglages généraux et le nombre de couleurs"
+
+msgid "The linked image field must store an attachment ID."
+msgstr "Le champ d’image lié doit enregistrer un ID de fichier joint."
+
+msgid "No image is linked to this field."
+msgstr "Aucune image n’est liée à ce champ."
+
+msgid "Loading colour suggestions…"
+msgstr "Chargement des suggestions de couleurs…"
+
+msgid "Custom colour"
+msgstr "Couleur personnalisée"
+
+
+msgid "HEX value"
+msgstr "Valeur HEX"
+
+msgid "Pick one of the colours matched to the image."
+msgstr "Choisissez l’une des couleurs correspondant à l’image."
